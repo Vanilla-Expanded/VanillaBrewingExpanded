@@ -15,7 +15,7 @@ namespace VanillaBrewingExpanded
                 hediff.Severity -= 0.2f;
                 
             }
-            Hediff hediff2 = this.pawn.health.hediffSet.GetFirstHediffOfDef(HediffDef.Named("GutWorms"), false);
+            Hediff hediff2 = this.pawn.health.hediffSet.GetFirstHediffOfDef(InternalDefOf.GutWorms, false);
             if (hediff2 != null)
             {
                 

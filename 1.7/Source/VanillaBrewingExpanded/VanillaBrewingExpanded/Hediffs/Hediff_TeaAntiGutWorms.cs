@@ -10,7 +10,7 @@ namespace VanillaBrewingExpanded
         {
             base.PostAdd(dinfo);
             
-            Hediff hediff2 = this.pawn.health.hediffSet.GetFirstHediffOfDef(HediffDef.Named("GutWorms"), false);
+            Hediff hediff2 = this.pawn.health.hediffSet.GetFirstHediffOfDef(InternalDefOf.GutWorms,false);
             if (hediff2 != null)
             {
                 

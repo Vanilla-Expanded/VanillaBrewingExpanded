@@ -39,7 +39,7 @@
 	<ThingDef ParentName="VBE_DrugToolBase">
 		<defName>VBE_Cider</defName>
 		<label>cider</label>
-		<description>A barely alcoholic beverage meant to be refreshing and fruity. Try as anybody might it is pointless trying to get inebriated by cider alone, thus it is popular among those with prior addiction. Anecdotally, many praise it for supposed antioxidant properties.</description>
+		<description>A barely alcoholic beverage meant to be refreshing and fruity. Try as anybody might it is pointless trying to get inebriated by this cider alone. Anecdotally, many praise it for supposed antioxidant properties.</description>
 		<graphicData>
 			<texPath>Things/Items/Drinks/VBE_Cider</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>

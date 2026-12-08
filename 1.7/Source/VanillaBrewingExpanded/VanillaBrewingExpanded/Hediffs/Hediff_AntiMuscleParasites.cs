@@ -11,7 +11,7 @@ namespace VanillaBrewingExpanded
             base.PostAdd(dinfo);
            
 
-            Hediff hediff = this.pawn.health.hediffSet.GetFirstHediffOfDef(HediffDef.Named("MuscleParasites"), false);
+            Hediff hediff = this.pawn.health.hediffSet.GetFirstHediffOfDef(InternalDefOf.MuscleParasites, false);
             if (hediff != null)
             {
 
